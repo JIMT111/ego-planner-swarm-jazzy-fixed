@@ -268,9 +268,9 @@ def generate_launch_description():
     # ld.add_action(mockamap_node)
     ld.add_action(so3_quadrotor_simulator)
     ld.add_action(so3_control_container)
-    ld.add_action(poscmd_2_odom_node)
+    # ld.add_action(poscmd_2_odom_node)
     
     ld.add_action(odom_visualization_node)
-    ld.add_action(pcl_render_node)
+    # ld.add_action(pcl_render_node)
 
     return ld
